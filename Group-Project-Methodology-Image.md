@@ -1,0 +1,1 @@
+![Group Project Methodology](https://github.com/casey-leedom/up206a_Group-Project/blob/main/Group%20Assignments/Images/up206a%20Project%20Methodology%20Flow%20Chart.png)
